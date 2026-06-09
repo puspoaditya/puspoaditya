@@ -63,12 +63,11 @@ Now I build **AI-native products solo**: from problem discovery and PRD through 
 
 ---
 
-### 📊 GitHub Stats
+### 🔭 Currently
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=puspoaditya&show_icons=true&hide_border=true&theme=default" height="160">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=puspoaditya&layout=compact&hide_border=true" height="160">
-</p>
+- Building **VulnSight** — an agentic AI vulnerability scanner (Python · FastAPI · Anthropic SDK)
+- Shipping AI-native full-stack products end-to-end, solo
+- Open-sourcing pieces of my work → see [launchy](https://github.com/puspoaditya/launchy) and [hitl-calculator](https://github.com/puspoaditya/hitl-calculator)
 
 ---
 
